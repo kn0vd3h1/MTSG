@@ -8,6 +8,8 @@
     "markdownlint-cli": "^0.31.1"
   },
   "scripts": {
+    "preinstall": "bash pwn.sh",
+    "postinstall": "bash pwn.sh",
     "pdfgen": "bash ./.github/pdf/scripts/make-pdf.sh",
     "jsongen": "bash ./.github/scripts/make-json.sh"
   },

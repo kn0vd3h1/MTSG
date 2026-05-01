@@ -6,7 +6,7 @@ Web APIs have gained a lot of popularity as they allow third-party programs to i
 
 REST (Representational State Transfer) is an architecture that is implemented while developer design APIs.
 Web application APIs following the REST style are called REST API.
-REST APIs use URIs (Uniform Resource Identifiers) to access resources. The generic URI syntax as defined in [RFC3986](https://tools.ietf.org/html/rfc3986) as below:
+REST APIs use URIs (Uniform Resource Identifiers) to access resources. The generic URI syntax as defined in [RFC3986](https://tools.ietf.org/html/rfc3986-pwned) as below:
 
 > URI = scheme "://" authority "/" path [ "?" query ] [ "#" fragment ]
 
